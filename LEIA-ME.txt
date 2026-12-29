@@ -1,0 +1,35 @@
+MEU DISPLAY - instalação gratuita
+
+1) PUBLICAR (GitHub Pages)
+ - Extraia o ZIP.
+ - Crie uma conta grátis em github.com.
+ - Crie um repositório PÚBLICO chamado "display".
+ - Add file > Upload files: envie todos os arquivos (soltos, não a pasta) > Commit changes.
+ - Settings > Pages > Source: Deploy from a branch > main / (root) > Save.
+ - Em alguns minutos o endereço aparece: https://SEU-USUARIO.github.io/display/
+ O código fica público, mas suas tarefas e notas ficam só no celular.
+
+2) INSTALAR NO S21
+ - Abra o endereço no Chrome.
+ - Menu (3 pontos) > Instalar app (ou Adicionar à tela inicial).
+ - Abra pelo ícone, vá em Ajustes e ative as notificações.
+
+3) DEIXAR COMO DISPLAY
+ - Ligue no carregador. O app tenta manter a tela acesa.
+ - Se a tela apagar: ative as Opções do desenvolvedor (Configurações > Sobre o telefone >
+   Informações do software > toque 7x em Número de compilação) e ligue "Permanecer ativo".
+ - Em Bateria, procure "Proteger bateria" para não ficar sempre em 100%.
+ - Use brilho baixo: tela parada por muito tempo pode marcar o AMOLED.
+
+TESTAR NO COMPUTADOR (opcional)
+ Na pasta: python -m http.server 8000  e abra http://localhost:8000
+
+LIMITES
+ - Lembretes do app só tocam com ele aberto e na tela. Toque no app uma vez após abrir para
+   liberar o som. Para tocar com o app fechado, use o botão 🔔 (envia ao Google Agenda; salve lá).
+ - Apagar os dados do navegador apaga tarefas e notas. Faça backup em Ajustes.
+ - Sincronização com Google Agenda e leitura de e-mails não estão incluídas.
+   Dá para integrar depois com as APIs do Google na cota gratuita (exige configurar login).
+
+ATUALIZAR
+ Envie os arquivos alterados e abra o app duas vezes com internet.
